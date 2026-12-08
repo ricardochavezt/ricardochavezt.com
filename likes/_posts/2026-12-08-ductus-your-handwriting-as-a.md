@@ -45,3 +45,5 @@ uid: 01a2573c-3910-78bf-9d1e-d92957c17789
 ---
 
 Allows you to generate a font, in .otf and .woff2 formats, from your handwriting, entirely from the browser 👍🏼👍🏼. Obviously a bit tedious (26 letters, upper and lower case, plus 10 digits and 32 punctuation signs), but that's the biggest complication, nothing else needed.
+
+(Via [Noon Pacific](https://noonpacific.com/noon/448))
